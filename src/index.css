@@ -1,20 +1,60 @@
 @import url('https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap');
 
+/* 라이트 모드 = 기본값 (책장·종이 느낌의 따뜻한 색) */
+:root {
+    --page-bg: #e9dcc6;   /* 화면 바깥: 나무 책장 */
+    --bg: #fbf5ea;        /* 가운데 앱: 종이 */
+    --text: #3b2c20;      /* 글자: 짙은 갈색 잉크 */
+    --sub-bg: #efe2cc;    /* 버튼·입력창·select 배경 */
+    --soft-bg: #f6ecdb;   /* 독후감 본문 상자 */
+    --border: #e2d2b8;    /* 구분선 */
+    --shadow: rgba(110, 76, 40, 0.25);
+
+    /* 책 평가 색 (1=인생책 ~ 5=별로예요) */
+    --rating-1: #7a9a57;
+    --rating-2: #b5a24a;
+    --rating-3: #d9a441;
+    --rating-4: #d07a45;
+    --rating-5: #a94a3d;
+}
+
+/* html에 dark 클래스가 붙으면 어두운 값으로 덮어쓰기 */
+:root.dark {
+    --page-bg: #17120e;
+    --bg: #241d17;
+    --text: #f0e4d0;
+    --sub-bg: #3a2f25;
+    --soft-bg: #2e251e;
+    --border: #45392d;
+    --shadow: rgba(0, 0, 0, 0.6);
+    color-scheme: dark;
+}
+
 body * {
     font-family: 'Nanum Pen Script', cursive;
 }
+
+button, input, textarea, select {
+    color: var(--text);
+}
+
 html,
 body {
     margin: 0;
     width: 100%
 }
 
+body {
+    background-color: var(--page-bg);
+}
+
 #root {
-    background-color: white;
+    background-color: var(--bg);
+    color: var(--text);
     max-width: 600px;
     margin: auto;
     min-height: 100vh;
     height: 100%;
-    box-shadow: rgba(100, 100, 100, 0.2) 0px 0px 29px 0px;
+    box-shadow: var(--shadow) 0px 0px 29px 0px;
     padding: 20px;
 }

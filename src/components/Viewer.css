@@ -1,0 +1,48 @@
+.Viewer > section {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.Viewer > section h4 {
+  font-size: 22px;
+  padding: 10px 0;
+}
+
+.emotion-img-wrapper {
+  width: 250px;
+  height: 250px;
+  margin: auto;
+  align-content: center;
+  color: #fff;
+  border-radius: 10px;
+  font-size: 25px;
+}
+
+.emotion-img-wrapper.img-1 {
+  background-color: var(--rating-1);
+}
+
+.emotion-img-wrapper.img-2 {
+  background-color: var(--rating-2);
+}
+
+.emotion-img-wrapper.img-3 {
+  background-color: var(--rating-3);
+}
+
+.emotion-img-wrapper.img-4 {
+  background-color: var(--rating-4);
+}
+
+.emotion-img-wrapper.img-5 {
+  background-color: var(--rating-5);
+}
+
+.content-wrapper {
+  background-color: var(--soft-bg);
+  padding: 20px;
+  font-size: 20px;
+  min-height: 100px;
+  text-align: left;
+  border-radius: 10px;
+}
