@@ -14,3 +14,21 @@
 .DiaryList .menu-bar button {
     flex: 1;
 }
+.DiaryList .search {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    padding: 10px 20px;
+    border: 2px solid transparent;
+    border-radius: 5px;
+    background-color: var(--sub-bg);
+    font-size: 18px;
+    outline: none;
+}
+.DiaryList .search::placeholder {
+    color: var(--text);
+    opacity: 0.5;
+}
+.DiaryList .search:focus {
+    border-color: #8b5e3c; /* 작성완료 버튼과 같은 가죽 갈색 */
+}
